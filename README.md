@@ -1,4 +1,4 @@
-A collection of LeetCode question
+A collection of LeetCode questions
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
