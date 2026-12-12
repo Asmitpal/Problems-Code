@@ -16,4 +16,12 @@ A collection of LeetCode question
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Asmitpal/Problems-Code/tree/master/0002-add-two-numbers) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Asmitpal/Problems-Code/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Asmitpal/Problems-Code/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
